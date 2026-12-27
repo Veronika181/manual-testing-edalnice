@@ -4,7 +4,7 @@
 
 ![pytest run of the SQL data-quality checks: 14 passed](docs/images/sql-checks.png)
 
-Manual testing documentation and SQL data-quality checks for [edalnice.gov.cz](https://edalnice.gov.cz), the official Czech e-shop for electronic motorway vignettes. The same site is covered by my automated tests in [Python](https://github.com/Veronika181/AutomationTesting_OwnProject) and [Java](https://github.com/Veronika181/selenium-java-edalnice). This repository shows the manual side: planning, test design, exploratory testing and bug reporting.
+Manual testing documentation and SQL data-quality checks for [edalnice.gov.cz](https://edalnice.gov.cz), the official Czech e-shop for electronic motorway vignettes. The same site is covered by my automated tests in [Python](https://github.com/Veronika181/selenium-python-edalnice) and [Java](https://github.com/Veronika181/selenium-java-edalnice). This repository shows the manual side: planning, test design, exploratory testing and bug reporting.
 
 ## 1. Manual testing
 

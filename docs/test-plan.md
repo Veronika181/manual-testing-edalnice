@@ -38,7 +38,7 @@ Verify that a customer can start buying a vignette and check vignette validity w
 | Exploratory testing | Language versions, accessibility, cookie banner, cancel button |
 | Cross-device check | Desktop and mobile viewport |
 
-Test cases are in [test-cases.md](test-cases.md). Defects are logged in [`bug-reports/`](../bug-reports) with severity and priority. Repeatable checks are also automated in [AutomationTesting_OwnProject](https://github.com/Veronika181/AutomationTesting_OwnProject) (Python) and [selenium-java-edalnice](https://github.com/Veronika181/selenium-java-edalnice) (Java).
+Test cases are in [test-cases.md](test-cases.md). Defects are logged in [`bug-reports/`](../bug-reports) with severity and priority. Repeatable checks are also automated in [selenium-python-edalnice](https://github.com/Veronika181/selenium-python-edalnice) (Python) and [selenium-java-edalnice](https://github.com/Veronika181/selenium-java-edalnice) (Java).
 
 ## 4. Environment
 
